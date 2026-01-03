@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FoodShare | Donor Feedback</title>
+  <link rel="stylesheet" href="./css/review.css">
+  <link rel="stylesheet" href="./css/toast.css">
+  <link rel="stylesheet" href="./css/footer.css">
+
+
+
+</head>
+<body>
+
+  <section class="review-section">
+    <div class="review-container">
+
+    
+
+    <div class="review-header">
+      <h2>Share Your Feedback</h2>
+      <p>Your feedback helps us improve food quality and build trust across the community.</p>
+    </div>
+
+    <div class="review-form">
+
+      <div class="stars-box">
+        <label>Overall Experience Rating (1–5)</label>
+        <input type="number" id="stars" min="1" max="5" placeholder="Enter a rating from 1 to 5">
+      </div>
+
+      <hr>
+
+      <div class="question">
+        <p>1. Was the food fresh and suitable  for consumption?</p>
+        <select id="q1">
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <p>2. Was the quantity as described by the donor?</p>
+        <select id="q2">
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <p>3. Was the food properly packed and hygienic?</p>
+        <select id="q3">
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <p>4. Was the donor cooperative during the pickup?</p>
+        <select id="q4">
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <p>5. Was the pickup and handover process smooth?</p>
+        <select id="q5">
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <button id="submitReview">Submit Feedback</button>
+
+    </div>
+
+    </div>
+
+  </section>
+
+  <script type="module" src="./js/review.js"></script>
+  <script type="module" src="./js/toast.js"></script>
+  <script type="module" src="./js/footer.js"></script>
+
+
+</body>
+</html>

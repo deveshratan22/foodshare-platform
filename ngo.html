@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FoodShare | NGO Portal</title>
+  <link rel="stylesheet" href="css/ngo.css" />
+  <link rel="stylesheet" href="css/toast.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- HEADER -->
+  <div class="dashboard-header">
+    <h2 id="dashboardTitle">NGO Operations Dashboard</h2>
+
+    <div class="top-actions">
+      <button id="viewProfileBtn">My Profile</button>
+      <button id="contactBtn">Contact Support</button>
+    </div>
+  </div>
+
+  <!-- AVAILABLE FOOD -->
+  <div class="card">
+    <h3>Available Food Donations</h3>
+    <div id="foodList"></div>
+  </div>
+
+  <!-- HISTORY -->
+  <div class="card">
+    <button id="historyBtn" class="link-btn">View Request History</button>
+
+    <div id="historySection" style="display:none;">
+      <h3>Request & Delivery History</h3>
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <!-- DELIVERY MANAGEMENT -->
+  <div class="card">
+    <h3>Delivery Team Management</h3>
+
+    <div class="delivery-form">
+      <input type="text" id="newBoyName" placeholder="Full name" />
+      <input type="email" id="newBoyEmail" placeholder="Email address" />
+      <input type="password" id="newBoyPassword" placeholder="Create password" />
+      <input type="tel" id="newBoyPhone" placeholder="Contact number" />
+      <button id="addDeliveryBtn">Add Delivery Partner</button>
+    </div>
+
+    <div class="delivery-list">
+      <h4>Active Delivery Partners</h4>
+      <ul id="boysList"></ul>
+    </div>
+  </div>
+
+  <!-- LOGOUT -->
+  <button id="logoutBtn" class="logout">Sign Out</button>
+
+</div>
+
+<script type="module">
+  import { protectPage } from "./js/authGuard.js";
+  protectPage("ngo");
+</script>
+
+<script type="module" src="js/ngo.js"></script>
+<script type="module" src="js/footer.js"></script>
+<script type="module" src="js/toast.js"></script>
+
+
+</body>
+</html>

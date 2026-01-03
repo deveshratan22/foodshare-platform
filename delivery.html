@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FoodShare | Delivery Partner Portal</title>
+  <link rel="stylesheet" href="./css/delivery.css">
+  <link rel="stylesheet" href="./css/footer.css">
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h2 id="dashboardTitle">Delivery Partner Dashboard</h2>
+      <div class="top-actions">
+        <button id="contactBtn">Contact Support</button>
+        <button id="logoutBtn" class="logout">Sign Out</button>
+      </div>
+    </div>
+    <p id="dashboardPara">Delivery Partner Dashboard</p>
+
+
+    <!-- PICKUP LIST -->
+    <div class="card">
+      <h3>Assigned Pickups</h3>
+      <div id="pickupList"></div>
+    </div>
+
+  </div>
+
+  <script type="module">
+  import { protectPage } from "./js/authGuard.js";
+  protectPage("delivery");
+</script>
+
+
+  <script type="module" src="./js/delivery.js"></script>
+  <script type="module" src="./js/footer.js"></script>
+</body>
+</html>

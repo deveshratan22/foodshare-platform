@@ -1,0 +1,137 @@
+/* -------- RESET -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* -------- BODY -------- */
+body {
+  min-height: 100vh;
+}
+
+/* -------- SECTION -------- */
+.contact-section {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.55)
+    ),
+    url("/assets/images/contact.svg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+}
+
+/* -------- CONTENT -------- */
+.contact-content {
+  max-width: 520px;
+  color: #ffffff;
+  animation: fadeUp 0.6s ease;
+}
+
+/* -------- TITLE -------- */
+#title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+/* -------- USER INFO -------- */
+#userInfo {
+  display: inline-block;
+  font-size: 22px;              
+  background: rgba(0, 128, 0, 0.2);
+  color: #e8ffe8;
+  padding: 6px 14px;
+  border-radius: 999px;        
+  margin-bottom: 18px;
+}
+
+
+/* -------- TEXTAREA -------- */
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 20px;
+  resize: both;
+  margin-bottom: 16px;
+  color: black;
+  background-color: #D8C9A7;
+}
+
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255,255,255,0.25);
+}
+
+/* -------- BUTTON GROUP -------- */
+.btn-group {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 12px 18px;
+  border-radius: 12px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* -------- SEND -------- */
+#sendBtn {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #ffffff;
+}
+
+#sendBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(0, 114, 255, 0.45);
+}
+
+/* -------- BACK -------- */
+.back-btn {
+  background: rgba(255,255,255,0.15);
+  color: #ffffff;
+}
+
+.back-btn:hover {
+  background-color: #ff5e62;
+}
+
+/* -------- ANIMATION -------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 24px;
+  }
+
+  #title {
+    font-size: 26px;
+  }
+
+  .contact-content {
+    width: 100%;
+  }
+}

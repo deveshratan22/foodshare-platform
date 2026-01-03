@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FoodShare | Profile</title>
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/toast.css">
+</head>
+<body>
+
+  <div class="profile-wrapper">
+
+    <div class="profile-card">
+
+      <!-- Header -->
+      <div class="profile-header">
+        <div class="avatar">
+          <span>👤</span>
+        </div>
+        <h2 id="name">Loading...</h2>
+        <p class="role" id="role"></p>
+      </div>
+
+      <!-- Info -->
+      <div class="info">
+        <p><b>Email</b><span id="email"></span></p>
+        <p><b>Contact</b><span id="phone"></span></p>
+        <p id="rating"></p>
+        <p id="ngoInfo" style="display:none;"></p>
+      </div>
+
+      <!-- Impact -->
+      <div class="impact-box">
+        <p id="impact"></p>
+      </div>
+
+      <!-- Motivation -->
+      <p id="motivation"></p>
+
+      <button class="back-btn" onclick="history.back()">← Go Back</button>
+    </div>
+
+  </div>
+
+  <script type="module" src="js/profile.js"></script>
+  <script type="module" src="js/footer.js"></script>
+  <script type="module" src="js/toast.js"></script>
+
+</body>
+</html>

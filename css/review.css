@@ -1,0 +1,162 @@
+/* -------- RESET -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* -------- BODY -------- */
+body {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.25),
+      rgba(0, 0, 0, 0.25)
+    ),
+    url("../assets/images/review.svg");
+
+  background-repeat: no-repeat;        
+  background-size: contain;            
+  background-position: right bottom;   
+}
+
+
+/* -------- SECTION -------- */
+.review-section {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.review-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+
+/* -------- HEADER -------- */
+.review-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.review-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.review-header p {
+  font-size: 20px;
+  font-weight: 500;
+  display: inline-block;           
+  background: #43cea2;
+  color: #fff;
+  padding: 6px 14px;
+  border-radius: 999px;         
+  margin: 5px;
+}
+
+/* -------- FORM -------- */
+.review-form {
+  width: 50%;             
+  max-width: 720px;       
+  margin: 0 auto;          
+  background: #f5edda;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.12);
+  animation: fadeUp 0.5s ease;
+}
+
+
+/* -------- STARS -------- */
+.stars-box {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.stars-box label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+}
+
+#stars {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #ffd54f;
+  font-size: 16px;
+  text-align: center;
+}
+
+/* -------- QUESTIONS -------- */
+.question {
+  margin-bottom: 14px;
+}
+
+.question p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1.5px solid #ccc;
+  font-size: 14px;
+}
+
+select:focus {
+  border-color: #43cea2;
+  outline: none;
+}
+
+/* -------- BUTTON -------- */
+#submitReview {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #43cea2, #36b18a);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+#submitReview:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(67, 206, 162, 0.45);
+}
+
+/* -------- ANIMATION -------- */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 520px) {
+  .review-form {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+  }
+}

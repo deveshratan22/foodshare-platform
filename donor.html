@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FoodShare | Donor Portal</title>
+  <link rel="stylesheet" href="css/donor.css" />
+  <link rel="stylesheet" href="css/toast.css"/>
+  <link rel="stylesheet" href="css/footer.css"/>
+
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- HEADER -->
+    <div class="dashboard-header">
+      <h2 id="dashboardTitle">Donor Dashboard</h2>
+
+      <div class="top-actions">
+        <button id="viewProfileBtn">My Profile</button>
+        <button id="contactBtn">Contact Support</button>
+      </div>
+    </div>
+
+    <!-- POST FOOD -->
+    <div class="card">
+      <h3>Share Surplus Food</h3>
+
+      <div class="form-grid">
+        <input id="foodType" placeholder="Type of food" />
+        <input id="quantity" type="number" min="1" placeholder="Serves how many people" />
+        <input id="location" placeholder="Pickup location" />
+        <input id="pickupTime" type="time" />
+      </div>
+
+      <div class="form-actions">
+        <button id="useMyLocation" class="secondary">Use current location</button>
+        <button id="postFoodBtn" class="primary">Post donation</button>
+      </div>
+    </div>
+
+    <!-- ACTIVE POSTS -->
+    <div class="card">
+      <h3>Active Donations</h3>
+      <div id="myPosts"></div>
+    </div>
+
+    <!-- HISTORY -->
+    <div class="card">
+      <button id="toggleHistoryBtn" class="link-btn">View Donation History</button>
+
+      <div id="historySection" style="display:none;">
+        <h3>Donation History</h3>
+        <div id="historyPosts"></div>
+      </div>
+    </div>
+
+    <!-- LOGOUT -->
+    <button id="logoutBtn" class="logout">Sign Out</button>
+
+  </div>
+
+  <!-- Auth Guard -->
+  <script type="module">
+    import { protectPage } from "./js/authGuard.js";
+    protectPage("donor");
+  </script>
+
+  <script type="module" src="./js/donor.js"></script>
+  <script type="module" src="./js/toast.js"></script>
+  <script type="module" src="./js/footer.js"></script>
+
+
+</body>
+</html>

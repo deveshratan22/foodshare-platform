@@ -1,0 +1,54 @@
+/* ---------- GLOBAL TOAST ---------- */
+#toast {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  min-width: 260px;
+  max-width: 360px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.25);
+  opacity: 0;
+  transform: translateY(-20px);
+  pointer-events: none;
+  transition: all 0.35s ease;
+  z-index: 9999;
+}
+
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* variants */
+#toast.success {
+  background: linear-gradient(135deg, #43cea2, #36b18a);
+}
+
+#toast.error {
+  background: linear-gradient(135deg, #ff4d4f, #d9363e);
+}
+
+#toast.warning {
+  background: linear-gradient(135deg, #ffa502, #e0a800);
+}
+
+#toast.info {
+  background: linear-gradient(135deg, #3498db, #2c80b4);
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  #toast {
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, -20px);
+  }
+
+  #toast.show {
+    transform: translate(-50%, 0);
+  }
+}

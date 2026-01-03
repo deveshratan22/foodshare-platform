@@ -1,0 +1,167 @@
+/* -------- RESET -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+/* -------- BODY -------- */
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.55),
+      rgba(0,0,0,0.55)
+    ),
+    url("/assets/images/delivery.svg");
+}
+
+
+/* -------- DASHBOARD -------- */
+.dashboard {
+  flex: 1;              
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 16px 40px;
+}
+
+
+/* -------- HEADER -------- */
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.dashboard-header h2 {
+  font-size: 22px;
+  font-weight: 700;
+  display: inline-block;           
+  background: #beac81;
+  color: #000000;
+  padding: 6px 14px;
+  border-radius: 999px;       
+  margin: 5px;
+}
+
+#dashboardPara {
+  font-size: 22px;
+  font-weight: 700;  
+  background: #beac81;        
+  color: #000000;
+  padding: 6px 14px;     
+  margin-bottom: 15px;
+}
+
+/* -------- ACTIONS -------- */
+.top-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.top-actions button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #e3f2fd;
+  color: #1565c0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.logout {
+  background: #ffebee !important;
+  color: #c62828 !important;
+}
+
+/* -------- CARD -------- */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+/* -------- FOOD CARD -------- */
+.food-card {
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+  background: rgba(33, 150, 243, 0.08);
+  border: 1px solid rgba(33, 150, 243, 0.25);
+}
+
+/* -------- FOOD CARD TEXT -------- */
+.food-card h4 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.food-card p {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #444;
+}
+
+/* -------- BUTTONS -------- */
+.food-card button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+/* Picked */
+.food-card button:not([disabled]):first-of-type {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.food-card button:not([disabled]):first-of-type:hover {
+  background: #ffe69c;
+}
+
+/* Delivered */
+.food-card button:not([disabled]):last-of-type {
+  background: #d4edda;
+  color: #155724;
+}
+
+.food-card button:not([disabled]):last-of-type:hover {
+  background: #c3e6cb;
+}
+
+/* Disabled */
+.food-card button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* -------- MOBILE -------- */
+@media (max-width: 600px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+
+
+

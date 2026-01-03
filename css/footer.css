@@ -1,0 +1,33 @@
+.footer-wrapper {
+  width: 100%;
+}
+
+/* Footer styling */
+.site-footer {
+  width: 100%;
+  padding: 12px 10px;
+  text-align: center;
+  background: #817760;
+  color: #d7d6d6;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: auto;
+}
+
+
+.site-footer a{
+  width: 100%;
+  padding: 12px 10px;
+  text-align: center;
+  background: #817760;
+  color: #d7d6d6;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: auto;
+  text-decoration: none;
+}
+
+.site-footer a:hover{
+  text-decoration: underline;
+  color: #D8C9A7;
+}

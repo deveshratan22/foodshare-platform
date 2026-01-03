@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FoodShare | Create Account</title>
+  <link rel="stylesheet" href="css/signup.css" />
+  <link rel="stylesheet" href="css/toast.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+
+</head>
+<body>
+
+  <div class="auth-wrapper">
+
+    <!-- LEFT : Illustration -->
+    <div class="auth-illustration">
+      <h1><a href="/index.html">FoodShare</a></h1>
+      <p>Turning surplus food into hope and care 🍽️</p>
+      <!-- Image via CSS (unDraw) -->
+    </div>
+
+    <!-- RIGHT : Signup Form -->
+    <div class="auth-form">
+      <h2>Start your journey with FoodShare</h2>
+
+      <input type="text" id="name" placeholder="Enter your full name" />
+      <input type="email" id="email" placeholder="Enter your email address" />
+      <input type="tel" id="mobile" placeholder="Enter 10-digit mobile number" maxlength="10" />
+
+      <div class="password-wrapper">
+        <input type="password" id="password" placeholder="Create a password" />
+        <span id="togglePassword">👁️</span>
+        <div class="password-hint" id="passwordHint">
+          <p>Password must contain:</p>
+          <ul>
+            <li id="rule-length">❌ At least 8 characters</li>
+            <li id="rule-upper">❌ One uppercase letter</li>
+            <li id="rule-lower">❌ One lowercase letter</li>
+            <li id="rule-number">❌ One number</li>
+            <li id="rule-special">❌ One special character</li>
+          </ul>
+        </div>
+      </div>
+
+      <select id="role">
+        <option value="">I am a</option>
+        <option value="donor">Donor</option>
+        <option value="ngo">NGO</option>
+      </select>
+
+      <button id="signupBtn">Create Account</button>
+
+      <p class="formend">
+        Already have an account?
+        <a href="login.html">Sign In</a>
+        
+      </p>
+    </div>
+
+  </div>
+
+
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/passwordToggle.js"></script>
+  <script type="module" src="js/footer.js"></script>
+</body>
+</html>

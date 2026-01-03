@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FoodShare | Admin Console</title>
+  <link rel="stylesheet" href="css/admin.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+</head>
+<body>
+
+  <div class="admin-dashboard">
+
+    <!-- HEADER -->
+    <header class="admin-header">
+      <h1>FoodShare Admin Dashboard</h1>
+      <button id="logoutBtn" class="logout">Sign Out</button>
+    </header>
+
+    <!-- PROFILES -->
+    <section class="admin-section">
+      <div class="section-header">
+        <h2>User Profiles</h2>
+        <select id="roleFilter">
+          <option value="all">All Roles</option>
+          <option value="donor">Food Donors</option>
+          <option value="ngo">NGO / Volunteers</option>
+          <option value="delivery">Delivery Partners</option>
+        </select>
+      </div>
+
+      <div id="profilesList" class="grid"></div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="admin-section">
+      <h2>Donor Feedback & Ratings</h2>
+      <div id="donorList" class="grid"></div>
+      <div id="reviewList" class="review-panel"></div>
+    </section>
+
+    <!-- MESSAGES -->
+    <section class="admin-section">
+      <h2>User Messages</h2>
+
+      <div class="message-columns">
+        <div>
+          <h3>New Messages</h3>
+          <div id="unreadMessages" class="grid"></div>
+        </div>
+
+        <div>
+          <h3>Resolved Messages</h3>
+          <div id="readMessages" class="grid"></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <script type="module">
+  import { protectPage } from "./js/authGuard.js";
+  protectPage("admin");
+</script>
+
+
+  <script type="module" src="js/admin.js"></script>
+  <script type="module" src="js/footer.js"></script>
+</body>
+</html>
