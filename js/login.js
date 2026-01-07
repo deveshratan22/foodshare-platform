@@ -81,7 +81,7 @@ forgotPasswordBtn.addEventListener("click", async (e) => {
 
   try {
     await sendPasswordResetEmail(auth, email);
-    showToast("Password reset link sent. Please check your email.", "success");
+    showToast("If an account exists with this email, a password reset link has been sent.", "success");
   } catch (error) {
     showToast("Unable to send reset email. Please try again later.", "error");
   }
